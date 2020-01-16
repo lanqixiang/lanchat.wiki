@@ -11,4 +11,4 @@ this.gradient,//渐变色
 this.backgroundBlendMode,//图像混合模式，具体去百度
 this.shape = BoxShape.rectangle,//形状,BoxShape.circle和borderRadius不能同时使用
 })
-具体可参考：https://www.jianshu.com/p/f4ffab064336
+"具体可参考：https://www.jianshu.com/p/f4ffab064336":https://www.jianshu.com/p/f4ffab064336
