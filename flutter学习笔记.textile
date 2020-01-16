@@ -1,0 +1,14 @@
+1、decoration ：
+
+Flutter 的 Decoration 就是 android 的 shape，可以设置：背景色 背景图 边框 圆角 阴影 渐变色 的等属性，Decoration 是基类，我们一般都是用 Decoration 的子类：BoxDecoration
+const BoxDecoration({
+this.color,//背景色
+this.image,//图片
+this.border,//描边
+this.borderRadius,//圆角大小
+this.boxShadow,//阴影
+this.gradient,//渐变色
+this.backgroundBlendMode,//图像混合模式，具体去百度
+this.shape = BoxShape.rectangle,//形状,BoxShape.circle和borderRadius不能同时使用
+})
+具体可参考：https://www.jianshu.com/p/f4ffab064336
