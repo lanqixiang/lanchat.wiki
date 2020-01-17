@@ -16,3 +16,5 @@ this.shape = BoxShape.rectangle,//形状,BoxShape.circle和borderRadius不能同
 2、flagbutton ？？？？
 
 3、Positioned
+4、onNotification
+5、physics
